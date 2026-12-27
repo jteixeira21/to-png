@@ -1,0 +1,6 @@
+pillow>=11.3
+tkinterdnd2
+pillow-heif
+pillow-jxl-plugin
+resvg-py
+rawpy

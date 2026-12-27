@@ -1,0 +1,11 @@
+# Pictures land in this folder by default. Never upload them.
+*
+!.gitignore
+!.gitattributes
+!LICENSE
+!README.md
+!requirements.txt
+!Start To Png.bat
+!To Png.pyw
+!tests/
+!tests/test_to_png.py
